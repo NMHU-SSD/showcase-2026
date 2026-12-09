@@ -143,6 +143,40 @@
     "openInNewTab": true
   },
 
+
+  {
+    "slug": "AD-Cashtronix",
+    "title": "Final Project: Cashtronix (screenshot only)",
+    "description": "Application that gives you quote to sell your device. Based on Ebay pricing dataset. ",
+    "student": "Amir Delshadi",
+    "course": "BSSD 3310/5310 Web Applications",
+    "semester": "fall",
+    "file": "/projects/AD-Cashtronix/form.png",
+    "thumbnail": "/projects/AD-Cashtronix/home.png",
+    "openInNewTab": false
+  },
+  {
+    "slug": "LO-Final",
+    "title": "Final Project: Womens Health Tracker (screenshot only)",
+    "description": "Menstrual Cycle tracker. ",
+    "student": "Lydia Okojie",
+    "course": "BSSD 3310/5310 Web Applications",
+    "semester": "fall",
+    "file": "/projects/LO-Final/calendar.png",
+    "thumbnail": "/projects/LO-Final/form.png",
+    "openInNewTab": false
+  },
+  {
+    "slug": "BMH-Final",
+    "title": "Final Project: Song Danceability Finder (screenshot only)",
+    "description": "Search songs in dataset to view danceability score and find songs with similar scores.",
+    "student": "Benito Martinez-Heredia",
+    "course": "BSSD 3310/5310 Web Applications",
+    "semester": "fall",
+    "file": "/projects/BMH-Final/results.png",
+    "thumbnail": "/projects/BMH-Final/form.png",
+    "openInNewTab": false
+  },
   {
     "slug": "DM-HW5",
     "title": "Canvas drag and drop Interactive",
@@ -187,6 +221,7 @@
     "thumbnail": "/projects/LO-Madlibs/screenshot.png",
     "openInNewTab": false
   }
+  
   
 
 
